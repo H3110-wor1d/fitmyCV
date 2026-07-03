@@ -196,3 +196,9 @@ frontend/
 
 langgraph.json              LangGraph Studio config
 ```
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE).
