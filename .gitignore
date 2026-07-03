@@ -1,0 +1,27 @@
+# Python
+backend/venv
+backend/.venv
+backend/__pycache__
+**/__pycache__
+**/*.pyc
+
+# Node
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Secrets
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# LangGraph Studio local runtime cache
+.langgraph_api
+
+# MLflow local tracking store (if run locally instead of a separate server)
+mlruns
+
+# Editor / OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+  "dependencies": ["./backend"],
+  "graphs": {
+    "agent": "./backend/agent/graph.py:compiled_graph"
+  },
+  "env": "./backend/.env"
+}
